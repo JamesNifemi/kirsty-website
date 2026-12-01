@@ -328,3 +328,7 @@ body.menu-open .nav__burger{position:fixed;top:28px;right:28px;z-index:60;color:
   .prog{padding:56px var(--side)}
   .cta__copy{padding:340px var(--side) 40px}
 }
+
+/* nav top spacing from Figma: 41px from top edge of hero image */
+.nav{padding-top:clamp(20px,2.85vw,41px)}
+@media (max-width:600px){.nav{padding-top:20px}}
